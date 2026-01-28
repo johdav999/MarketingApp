@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "MarketingApp.Shared/1.0.0": {
+        "runtime": {
+          "MarketingApp.Shared.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MarketingApp.Shared/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

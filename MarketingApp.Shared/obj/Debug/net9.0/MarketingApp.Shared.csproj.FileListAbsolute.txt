@@ -1,0 +1,11 @@
+C:\Users\Johan\source\repos\MarketingApp\MarketingApp.Shared\bin\Debug\net9.0\MarketingApp.Shared.deps.json
+C:\Users\Johan\source\repos\MarketingApp\MarketingApp.Shared\bin\Debug\net9.0\MarketingApp.Shared.dll
+C:\Users\Johan\source\repos\MarketingApp\MarketingApp.Shared\bin\Debug\net9.0\MarketingApp.Shared.pdb
+C:\Users\Johan\source\repos\MarketingApp\MarketingApp.Shared\obj\Debug\net9.0\MarketingApp.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Johan\source\repos\MarketingApp\MarketingApp.Shared\obj\Debug\net9.0\MarketingApp.Shared.AssemblyInfoInputs.cache
+C:\Users\Johan\source\repos\MarketingApp\MarketingApp.Shared\obj\Debug\net9.0\MarketingApp.Shared.AssemblyInfo.cs
+C:\Users\Johan\source\repos\MarketingApp\MarketingApp.Shared\obj\Debug\net9.0\MarketingApp.Shared.csproj.CoreCompileInputs.cache
+C:\Users\Johan\source\repos\MarketingApp\MarketingApp.Shared\obj\Debug\net9.0\MarketingApp.Shared.dll
+C:\Users\Johan\source\repos\MarketingApp\MarketingApp.Shared\obj\Debug\net9.0\refint\MarketingApp.Shared.dll
+C:\Users\Johan\source\repos\MarketingApp\MarketingApp.Shared\obj\Debug\net9.0\MarketingApp.Shared.pdb
+C:\Users\Johan\source\repos\MarketingApp\MarketingApp.Shared\obj\Debug\net9.0\ref\MarketingApp.Shared.dll

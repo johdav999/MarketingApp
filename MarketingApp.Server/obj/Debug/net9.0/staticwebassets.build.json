@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "tHnskSlb+Lz6srPuHcXl6PjYqLIBWmIMMkJYaApOAxY=",
+  "Source": "MarketingApp.Server",
+  "BasePath": "_content/MarketingApp.Server",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

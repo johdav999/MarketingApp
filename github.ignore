@@ -1,0 +1,30 @@
+# Build outputs
+**/bin/
+**/obj/
+
+# User/IDE files
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local databases / secrets
+*.db
+*.db-shm
+*.db-wal
+appsettings.*.local.json
+
+# Node (if you later add tooling)
+node_modules/
